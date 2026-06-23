@@ -11,7 +11,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/101_utca.webp",
     "svgPath": "M351.46,1091.61h576.77l-.38,163.15H350.31",
     "detailUrl": "/apartmans/101",
-    "available": true
+    "available": true,
+    "price": 164400000,
+    "priceFormatted": "164 400 000 Ft"
   },
   {
     "id": "102",
@@ -25,7 +27,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/102_utca.webp",
     "svgPath": "M1197.3,1103.5l526.91,1.91-1.15,152.43-494.41.37-31.74.77",
     "detailUrl": "/apartmans/102",
-    "available": true
+    "available": true,
+    "price": 110400000,
+    "priceFormatted": "110 400 000 Ft"
   },
   {
     "id": "103",
@@ -40,7 +44,9 @@
     "svgType": "polygon",
     "svgPath": "804.26 0 2.87 1.15 0 260.81 791.62 267.13 804.26 0",
     "detailUrl": "/apartmans/103",
-    "available": true
+    "available": true,
+    "price": 101500000,
+    "priceFormatted": "101 500 000 Ft"
   },
   {
     "id": "104",
@@ -55,7 +61,9 @@
     "svgType": "path",
     "svgPath": "M0,0h740.49s10.91,255.64,0,255.64H17.81L0,0Z",
     "detailUrl": "/apartmans/104",
-    "available": true
+    "available": true,
+    "price": 174900000,
+    "priceFormatted": "174 900 000 Ft"
   },
   {
     "id": "201",
@@ -69,7 +77,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/201_utca.webp",
     "svgPath": "M350.76,838.34l576.38,11.87.77,214.85-577.15-2.3",
     "detailUrl": "/apartmans/201",
-    "available": true
+    "available": true,
+    "price": 127100000,
+    "priceFormatted": "127 100 000 Ft"
   },
   {
     "id": "202",
@@ -83,7 +93,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/202_utca.webp",
     "svgPath": "M1196.96,857.23l529.66,10.34-1.15,224.43-528.89-2.3",
     "detailUrl": "/apartmans/202",
-    "available": true
+    "available": true,
+    "price": 124000000,
+    "priceFormatted": "124 000 000 Ft"
   },
   {
     "id": "203",
@@ -98,7 +110,9 @@
     "svgType": "polygon",
     "svgPath": "804.26 0 0 0 0 348.13 796.21 348.13 804.26 0",
     "detailUrl": "/apartmans/203",
-    "available": true
+    "available": true,
+    "price": 121800000,
+    "priceFormatted": "121 800 000 Ft"
   },
   {
     "id": "204",
@@ -113,7 +127,9 @@
     "svgType": "polygon",
     "svgPath": "0 0 0 347.55 739.91 347.55 739.91 4.02 0 0",
     "detailUrl": "/apartmans/204",
-    "available": true
+    "available": true,
+    "price": 113200000,
+    "priceFormatted": "113 200 000 Ft"
   },
   {
     "id": "301",
@@ -127,7 +143,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/301_utca.webp",
     "svgPath": "M328.78,825.64l-39.83-35.23,11.11-1.91,358.47-159.32,299.49,8.81-65.11,159.7,3.45,20.3,18,18.38",
     "detailUrl": "/apartmans/301",
-    "available": true
+    "available": true,
+    "price": 174400000,
+    "priceFormatted": "174 400 000 Ft"
   },
   {
     "id": "302",
@@ -144,7 +162,9 @@
     "svgType": "polygon",
     "svgPath": "0 67.21 0 130.21 1036.4 140.68 1035.89 77.23 974.74 76.85 975 15.83 961.98 12 65.43 0 52.91 5.62 52.66 67.79 0 67.21",
     "detailUrl": "/apartmans/302",
-    "available": true
+    "available": true,
+    "price": 109400000,
+    "priceFormatted": "109 400 000 Ft"
   },
   {
     "id": "001",
@@ -158,7 +178,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/001_utca.webp",
     "svgPath": "M.77,0l756.32.19v218.83S0,212.82,0,212.82",
     "detailUrl": "/apartmans/001",
-    "available": true
+    "available": true,
+    "price": 168200000,
+    "priceFormatted": "168 200 000 Ft"
   },
   {
     "id": "002",
@@ -172,7 +194,9 @@
     "overlay": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/overlays/002_utca.webp",
     "svgPath": "M60.83,0l685.15,2.43,2.94,218.62-682.91-3.83-34.85-17.62-2.3-17.81-17.43-20.3-10.91-.77L0,4.15",
     "detailUrl": "/apartmans/002",
-    "available": true
+    "available": true,
+    "price": 174800000,
+    "priceFormatted": "174 800 000 Ft"
   },
   {
     "id": "G-5",
@@ -182,7 +206,7 @@
     "bathrooms": null,
     "areaInterior": 0,
     "areaTerrace": null,
-    "floorplan": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/floorplans/G-5.webp",
+    "floorplan": null,
     "overlay": null,
     "svgType": "rect",
     "svgX": 0,
@@ -190,7 +214,9 @@
     "svgW": 194.04,
     "svgH": 176.68,
     "detailUrl": "/apartmans/g-5",
-    "available": true
+    "available": true,
+    "price": 190300000,
+    "priceFormatted": "190 300 000 Ft"
   },
   {
     "id": "G-4",
@@ -200,7 +226,7 @@
     "bathrooms": null,
     "areaInterior": 0,
     "areaTerrace": null,
-    "floorplan": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/floorplans/G-4.webp",
+    "floorplan": null,
     "overlay": null,
     "svgType": "rect",
     "svgX": 246.89,
@@ -208,7 +234,9 @@
     "svgW": 200.94,
     "svgH": 175.66,
     "detailUrl": "/apartmans/g-4",
-    "available": true
+    "available": true,
+    "price": 154800000,
+    "priceFormatted": "154 800 000 Ft"
   },
   {
     "id": "G-3",
@@ -218,7 +246,7 @@
     "bathrooms": null,
     "areaInterior": 0,
     "areaTerrace": null,
-    "floorplan": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/floorplans/G-3.webp",
+    "floorplan": null,
     "overlay": null,
     "svgType": "rect",
     "svgX": 489.96,
@@ -226,7 +254,9 @@
     "svgW": 199.4,
     "svgH": 177.19,
     "detailUrl": "/apartmans/g-3",
-    "available": true
+    "available": true,
+    "price": 107900000,
+    "priceFormatted": "107 900 000 Ft"
   },
   {
     "id": "G-2",
@@ -236,7 +266,7 @@
     "bathrooms": null,
     "areaInterior": 0,
     "areaTerrace": null,
-    "floorplan": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/floorplans/G-2.webp",
+    "floorplan": null,
     "overlay": null,
     "svgType": "rect",
     "svgX": 740.68,
@@ -244,7 +274,9 @@
     "svgW": 198.13,
     "svgH": 177.45,
     "detailUrl": "/apartmans/g-2",
-    "available": true
+    "available": true,
+    "price": 159400000,
+    "priceFormatted": "159 400 000 Ft"
   },
   {
     "id": "G-1",
@@ -254,7 +286,7 @@
     "bathrooms": null,
     "areaInterior": 0,
     "areaTerrace": null,
-    "floorplan": "https://raw.githubusercontent.com/UnbuiltMarket/interactive-apartment-filter-szechenyiresidence/main/assets/floorplans/G-1.webp",
+    "floorplan": null,
     "overlay": null,
     "svgType": "rect",
     "svgX": 981.19,
@@ -262,6 +294,8 @@
     "svgW": 196.09,
     "svgH": 178.98,
     "detailUrl": "/apartmans/g-1",
-    "available": true
+    "available": true,
+    "price": 142200000,
+    "priceFormatted": "142 200 000 Ft"
   }
 ]
